@@ -1,0 +1,388 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>TushkaCraft SMP Rules</title>
+  <style>
+    :root { --bg:#0b0f14; --card:#121823; --text:#e8eef6; --muted:#a9b4c2; --accent:#7dd3fc; --warn:#fbbf24; --bad:#fb7185; --good:#86efac; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial; background:var(--bg); color:var(--text); line-height:1.55; }
+    header { padding:32px 16px; border-bottom:1px solid rgba(255,255,255,.08); }
+    .wrap { max-width:980px; margin:0 auto; padding:0 16px; }
+    h1 { margin:0 0 6px; font-size:32px; letter-spacing:.2px; }
+    .sub { margin:0; color:var(--muted); }
+    main { padding:22px 0 48px; }
+    .grid { display:grid; grid-template-columns:1fr; gap:14px; }
+    @media (min-width: 880px){ .grid{ grid-template-columns:1fr 1fr; } }
+    section { background:var(--card); border:1px solid rgba(255,255,255,.08); border-radius:14px; padding:16px; }
+    h2 { margin:0 0 10px; font-size:18px; }
+    ul { margin:8px 0 0 18px; }
+    .pillrow { display:flex; gap:8px; flex-wrap:wrap; margin-top:10px; }
+    .pill { font-size:12px; color:var(--muted); border:1px solid rgba(255,255,255,.14); padding:4px 8px; border-radius:999px; }
+    .pill.good { border-color: rgba(134,239,172,.35); color: var(--good); }
+    .pill.warn { border-color: rgba(251,191,36,.35); color: var(--warn); }
+    .pill.bad  { border-color: rgba(251,113,133,.35); color: var(--bad); }
+    .enf { margin-top:12px; padding-top:12px; border-top:1px dashed rgba(255,255,255,.14); }
+    .enf h3 { margin:0 0 8px; font-size:14px; color:var(--accent); letter-spacing:.2px; }
+    .note { background:rgba(125,211,252,.08); border:1px solid rgba(125,211,252,.18); padding:10px 12px; border-radius:12px; color:var(--muted); margin-top:14px; }
+    footer { padding:18px 16px; border-top:1px solid rgba(255,255,255,.08); color:var(--muted); }
+    code { background:rgba(255,255,255,.08); padding:2px 6px; border-radius:8px; }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="wrap">
+      <h1>📜 TushkaCraft SMP Rules</h1>
+      <p class="sub">Fair play, good competition, and a community that includes underage players. Don’t ruin the server for others.</p>
+      <div class="note">
+        <strong>How bans work:</strong> Each rule below includes its own enforcement ladder up to a permanent ban. Staff can skip steps for severe or repeated behavior.
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="grid">
+
+      <!-- 1 -->
+      <section>
+        <h2>✅ 1) Fair Play (No Cheats / No Advantages)</h2>
+        <ul>
+          <li>No X-ray packs/mods/clients/resource packs or anything that reveals ores/caves/entities you shouldn’t see.</li>
+          <li>No hacks (killaura, fly, reach, auto-clickers, etc.).</li>
+          <li>No duping or exploit abuse. If you find an exploit, report it to staff.</li>
+          <li><strong>Build &amp; Paste / Schematics:</strong> You may NOT spawn, paste, duplicate, or place <strong>OP items</strong> or <strong>storage/items you shouldn’t have</strong>. If it bypasses survival progression, it’s an exploit.</li>
+          <li>Cosmetic/performance mods are fine only if they don’t give an advantage.</li>
+          <li><strong>Shaders:</strong> Allowed if they don’t cause issues. X-ray shaders are still cheating.</li>
+        </ul>
+        <div class="pillrow">
+          <span class="pill bad">High severity</span>
+          <span class="pill">Evidence: logs/recordings</span>
+        </div>
+        <div class="enf">
+          <h3>Enforcement (steps to perm ban)</h3>
+          <ul>
+            <li><strong>1st offense:</strong> Immediate removal of illicit gains + <strong>temp ban (3–14 days)</strong>.</li>
+            <li><strong>2nd offense:</strong> <strong>temp ban (14–30 days)</strong> + wipe of exploit progress as needed.</li>
+            <li><strong>3rd offense:</strong> <strong>PERMANENT BAN</strong>.</li>
+            <li><strong>Severe case (e.g., hacked client / major duping):</strong> can be <strong>PERM BAN immediately</strong>.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 2 -->
+      <section>
+        <h2>🧭 2) Chunk Claims (Protection &amp; Responsibility)</h2>
+        <ul>
+          <li>Claiming chunks protects you and your assets inside the claim.</li>
+          <li><strong>Inside claims:</strong> No griefing, no trapping, no “pranks” that cause damage—unless the claim owner explicitly allows it.</li>
+          <li><strong>Permissions = liability:</strong> If you grant access, you accept the risk. Betrayal/theft by someone you granted access to is <strong>NOT reportable</strong> (unless it breaks other rules like cheating, ToS violations, or server-crashing behavior).</li>
+        </ul>
+        <div class="pillrow">
+          <span class="pill warn">Context-based</span>
+          <span class="pill">Claims log actions</span>
+        </div>
+        <div class="enf">
+          <h3>Enforcement (steps to perm ban)</h3>
+          <ul>
+            <li><strong>1st offense:</strong> Warning + rollback/repair as needed.</li>
+            <li><strong>2nd offense:</strong> Temp ban (1–7 days) + restitution/repair required.</li>
+            <li><strong>3rd offense:</strong> Temp ban (7–30 days) + full rollback if needed.</li>
+            <li><strong>4th offense:</strong> <strong>PERMANENT BAN</strong>.</li>
+            <li><strong>Severe case (major claim grief / repeated bypass attempts):</strong> steps may be skipped.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 3 -->
+      <section>
+        <h2>⚔️ 3) PvP Rules (Claims Change the Game)</h2>
+        <ul>
+          <li><strong>Outside of claims is free-range PvP.</strong></li>
+          <li><strong>Inside claims:</strong> PvP is controlled by claim permissions/consent.</li>
+          <li><strong>Designated fights</strong> (duels, dispute settlements, organized matches) are done in the <strong>arena</strong>.</li>
+          <li><strong>No combat logging</strong> (leaving to avoid consequences).</li>
+        </ul>
+        <div class="pillrow">
+          <span class="pill">Arena = official disputes</span>
+          <span class="pill warn">Combat logging tracked</span>
+        </div>
+        <div class="enf">
+          <h3>Enforcement (steps to perm ban)</h3>
+          <ul>
+            <li><strong>Combat logging:</strong> 1st = warning + penalty, 2nd = temp ban (1–3 days), 3rd = temp ban (7–14 days), 4th = <strong>PERM BAN</strong>.</li>
+            <li><strong>Abusing claim PvP settings</strong> to trap/harass repeatedly: 1st = warning, 2nd = temp (3–7 days), 3rd = temp (14–30 days), 4th = <strong>PERM BAN</strong>.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 4 -->
+      <section>
+        <h2>🛡️ 4) Spawn Protection</h2>
+        <ul>
+          <li><strong>1 chunk Safe Zone:</strong> No PvP, no stealing, no traps, no griefing.</li>
+          <li><strong>4 square chunk No-Build Zone:</strong> No bases/farms/redstone/shops/“temporary” structures meant to stay.</li>
+          <li>Outside those zones: free range (other rules still apply).</li>
+        </ul>
+        <div class="pillrow">
+          <span class="pill bad">Zero tolerance area</span>
+          <span class="pill">Easy enforcement</span>
+        </div>
+        <div class="enf">
+          <h3>Enforcement (steps to perm ban)</h3>
+          <ul>
+            <li><strong>1st offense:</strong> Immediate removal/rollback + temp ban (1–7 days).</li>
+            <li><strong>2nd offense:</strong> Temp ban (7–30 days).</li>
+            <li><strong>3rd offense:</strong> <strong>PERMANENT BAN</strong>.</li>
+            <li><strong>Severe grief/trap at spawn:</strong> may be <strong>PERM BAN immediately</strong>.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 5 -->
+      <section>
+        <h2>🧱 5) Griefing / Stealing (Free-Range Rules)</h2>
+        <ul>
+          <li><strong>Unclaimed chunks are free-range.</strong></li>
+          <li><strong>Theft/Griefing is permitted</strong> in unclaimed chunks as long as it does NOT cause server-side issues, heavy lag, corruption, or crashing.</li>
+          <li><strong>Unclaimed player housing is still free-range</strong> (even if you “didn’t know” they planned to claim later).</li>
+          <li>Anything that becomes a server-health issue can be stopped/rolled back by staff.</li>
+        </ul>
+        <div class="pillrow">
+          <span class="pill good">Allowed in unclaimed</span>
+          <span class="pill warn">Server health limits</span>
+        </div>
+        <div class="enf">
+          <h3>Enforcement (steps to perm ban)</h3>
+          <ul>
+            <li><strong>Allowed actions</strong> here generally aren’t punishable.</li>
+            <li><strong>But:</strong> if your “free-range” actions cause lag/crashes/corruption: 1st = warning + stop immediately, 2nd = temp (3–14 days), 3rd = temp (14–30 days), 4th = <strong>PERM BAN</strong>.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 6 -->
+      <section>
+        <h2>🧨 6) Server Health / Lag (Non-Negotiable)</h2>
+        <ul>
+          <li>No lag machines, clock spam, or intentionally heavy builds.</li>
+          <li>Massive farms must be optimized and may require staff approval.</li>
+          <li>If staff says reduce lag, you do it.</li>
+        </ul>
+        <div class="pillrow">
+          <span class="pill bad">Performance priority</span>
+          <span class="pill">Stop when told</span>
+        </div>
+        <div class="enf">
+          <h3>Enforcement (steps to perm ban)</h3>
+          <ul>
+            <li><strong>1st offense:</strong> Immediate removal/disable + warning.</li>
+            <li><strong>2nd offense:</strong> Temp ban (3–7 days).</li>
+            <li><strong>3rd offense:</strong> Temp ban (14–30 days) + rollback of offending builds.</li>
+            <li><strong>4th offense:</strong> <strong>PERMANENT BAN</strong>.</li>
+            <li><strong>Intentional crash attempts:</strong> can be <strong>PERM BAN immediately</strong>.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 7 -->
+      <section>
+        <h2>🧭 7) World Travel Limits</h2>
+        <ul>
+          <li>Minecraft’s hard limit is ~29,000,000 blocks from center, but we’re not pushing it.</li>
+          <li><strong>Do NOT go beyond ±100,000 blocks</strong> unless staff approves it (reduces region bloat and server instability).</li>
+        </ul>
+        <div class="pillrow">
+          <span class="pill warn">Stability rule</span>
+          <span class="pill">Approval required</span>
+        </div>
+        <div class="enf">
+          <h3>Enforcement (steps to perm ban)</h3>
+          <ul>
+            <li><strong>1st offense:</strong> Warning + return to approved range.</li>
+            <li><strong>2nd offense:</strong> Temp ban (1–7 days).</li>
+            <li><strong>3rd offense:</strong> Temp ban (7–30 days).</li>
+            <li><strong>4th offense:</strong> <strong>PERMANENT BAN</strong>.</li>
+            <li><strong>If travel causes lag/region damage:</strong> staff may skip steps.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 8 -->
+      <section>
+        <h2>🌌 8) The End (Locked Until Raid)</h2>
+        <ul>
+          <li><strong>The End is OFF-LIMITS</strong> until the official End Raid date OR <strong>Easter Sunday 2026 (April 5, 2026)</strong> — whichever comes first.</li>
+          <li>Entering early, scouting early, or gaining early End advantage = rule violation.</li>
+        </ul>
+        <div class="pillrow">
+          <span class="pill bad">Progression gate</span>
+          <span class="pill">Easy proof</span>
+        </div>
+        <div class="enf">
+          <h3>Enforcement (steps to perm ban)</h3>
+          <ul>
+            <li><strong>1st offense:</strong> Temp ban (3–14 days) + removal of End gains/items.</li>
+            <li><strong>2nd offense:</strong> Temp ban (14–30 days).</li>
+            <li><strong>3rd offense:</strong> <strong>PERMANENT BAN</strong>.</li>
+            <li><strong>Organized early End raid / repeated bypass:</strong> may be <strong>PERM BAN immediately</strong>.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 9 -->
+      <section>
+        <h2>🧾 9) Shops &amp; Community Areas</h2>
+        <ul>
+          <li>Shops must be honest with clear pricing. No bait-and-switch.</li>
+          <li>Don’t modify community builds unless you have permission.</li>
+          <li>Spawn/community areas are held to a higher standard (keep it clean and respectful).</li>
+        </ul>
+        <div class="pillrow">
+          <span class="pill">Trust-based economy</span>
+          <span class="pill warn">Restitution likely</span>
+        </div>
+        <div class="enf">
+          <h3>Enforcement (steps to perm ban)</h3>
+          <ul>
+            <li><strong>1st offense:</strong> Warning + restitution/rollback.</li>
+            <li><strong>2nd offense:</strong> Temp ban (1–7 days) + shop shutdown if needed.</li>
+            <li><strong>3rd offense:</strong> Temp ban (7–30 days).</li>
+            <li><strong>4th offense:</strong> <strong>PERMANENT BAN</strong>.</li>
+            <li><strong>Major fraud scheme:</strong> staff may skip steps.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 10 -->
+      <section>
+        <h2>🚫 10) Inappropriate Builds / Content</h2>
+        <ul>
+          <li>No inappropriate/offensive builds in public view.</li>
+          <li>Private builds allowed only inside your claim and not visible from outside.</li>
+          <li>Staff decides what counts as “visible.”</li>
+        </ul>
+        <div class="pillrow">
+          <span class="pill warn">Underage players</span>
+          <span class="pill">Remove on sight</span>
+        </div>
+        <div class="enf">
+          <h3>Enforcement (steps to perm ban)</h3>
+          <ul>
+            <li><strong>1st offense:</strong> Immediate removal + warning (or mute if chat-related).</li>
+            <li><strong>2nd offense:</strong> Temp ban (3–14 days).</li>
+            <li><strong>3rd offense:</strong> Temp ban (14–30 days).</li>
+            <li><strong>4th offense:</strong> <strong>PERMANENT BAN</strong>.</li>
+            <li><strong>Extreme content:</strong> may be <strong>PERM BAN immediately</strong>.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 11 -->
+      <section>
+        <h2>🤝 11) Respect &amp; Conduct (Underage Players Present)</h2>
+        <ul>
+          <li>Be respectful. No harassment, bullying, slurs, discrimination, or threats.</li>
+          <li>No doxxing or sharing personal info — instant serious action.</li>
+          <li>Keep chat/signs/book text reasonably clean. Don’t be gross or edgy.</li>
+          <li><strong>Follow Discord ToS and Minecraft/Mojang ToS</strong> at all times.</li>
+        </ul>
+        <div class="pillrow">
+          <span class="pill bad">Behavior rule</span>
+          <span class="pill">ToS enforced</span>
+        </div>
+        <div class="enf">
+          <h3>Enforcement (steps to perm ban)</h3>
+          <ul>
+            <li><strong>Minor toxicity:</strong> 1st = warning, 2nd = mute/temp (1–3 days), 3rd = temp (7–14 days), 4th = <strong>PERM BAN</strong>.</li>
+            <li><strong>Slurs/threats/targeted harassment:</strong> 1st = temp (7–30 days), 2nd = <strong>PERM BAN</strong>.</li>
+            <li><strong>Doxxing:</strong> <strong>PERM BAN immediately</strong>.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 12 -->
+      <section>
+        <h2>🧩 12) Factions / Parties (Organization Rules)</h2>
+        <ul>
+          <li>Parties/factions are allowed for organized play (wars, alliances, territory planning, shop networks).</li>
+          <li>Factions/parties don’t override server rules. Claims, permissions, and consequences still apply.</li>
+          <li>Staff can step in if faction activity becomes harassment, exploit-based, or server-damaging.</li>
+        </ul>
+        <div class="pillrow">
+          <span class="pill">Organize responsibly</span>
+          <span class="pill warn">No rule shielding</span>
+        </div>
+        <div class="enf">
+          <h3>Enforcement (steps to perm ban)</h3>
+          <ul>
+            <li><strong>1st offense:</strong> Warning + disband/stop offending activity.</li>
+            <li><strong>2nd offense:</strong> Temp ban (3–14 days) for involved members.</li>
+            <li><strong>3rd offense:</strong> Temp ban (14–30 days).</li>
+            <li><strong>4th offense:</strong> <strong>PERMANENT BAN</strong> (repeat offenders / organizers).</li>
+            <li><strong>Cheating/exploits under a faction banner:</strong> punished under Rule #1 (often faster to perm).</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 13 -->
+      <section>
+        <h2>👮 13) Staff &amp; Enforcement</h2>
+        <ul>
+          <li>Staff has final say. Loopholes don’t protect you.</li>
+          <li>Staff can rollback, remove builds/items, jail, mute, or ban as needed.</li>
+          <li>Restitution may be required (return/replace items), especially for claim/spawn/community violations.</li>
+        </ul>
+        <div class="pillrow">
+          <span class="pill">Staff decision final</span>
+          <span class="pill warn">Steps can be skipped</span>
+        </div>
+        <div class="enf">
+          <h3>Enforcement (steps to perm ban)</h3>
+          <ul>
+            <li><strong>Ignoring staff direction:</strong> 1st = warning, 2nd = temp (1–7 days), 3rd = temp (7–30 days), 4th = <strong>PERM BAN</strong>.</li>
+            <li><strong>Threatening/harassing staff:</strong> may skip to temp/permanent depending on severity.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 14 -->
+      <section>
+        <h2>📣 14) Reporting</h2>
+        <ul>
+          <li>Report issues to staff with: <strong>who / what / where / when</strong>.</li>
+          <li>Screenshots or video if possible.</li>
+          <li>False reports made to harass people will be punished.</li>
+        </ul>
+        <div class="pillrow">
+          <span class="pill">Evidence helps</span>
+          <span class="pill warn">No harassment reports</span>
+        </div>
+        <div class="enf">
+          <h3>Enforcement (steps to perm ban)</h3>
+          <ul>
+            <li><strong>1st offense:</strong> Warning.</li>
+            <li><strong>2nd offense:</strong> Temp ban (1–7 days).</li>
+            <li><strong>3rd offense:</strong> Temp ban (7–30 days).</li>
+            <li><strong>4th offense:</strong> <strong>PERMANENT BAN</strong>.</li>
+            <li><strong>Coordinated false-report harassment:</strong> may skip steps.</li>
+          </ul>
+        </div>
+      </section>
+
+    </div>
+
+    <div class="note" style="margin-top:16px;">
+      <strong>Rules can change:</strong> Updates may happen due to new mods, exploits, server performance, or community issues.
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div><strong>TushkaCraft SMP</strong> — Play fair, build smart, and keep it respectful.</div>
+      <div style="margin-top:6px;">Tip: If you want, I can also convert this into a clean Markdown page for a website/wiki (GitHub Pages, Notion, etc.).</div>
+    </div>
+  </footer>
+</body>
+</html>
